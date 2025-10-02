@@ -1,0 +1,751 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+.nav-container{
+    display: flex;
+    width: 90%;  
+    max-width: 1400px;
+    height: 100px;
+    background-color: transparent;    
+    margin: 0 auto;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px ;
+    font-size: 1.5rem;
+}
+.nav-links-container{
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2vw;
+  font-size: 1rem;
+  font-family: "Arimo", sans-serif;
+}
+.nav-links-container a{
+    text-decoration: none;
+    color: black;
+}
+#purple-nav-link{
+    color:#6851ff ;
+}
+#purple-nav-link:hover{
+    color: black;
+}
+.nav-container img {
+    width: auto;
+    height: 35px;
+    cursor: pointer;
+}
+.nav-buttons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Theme{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    border: 0.1px solid grey;
+    margin-right: -18px;
+    z-index: 999;
+    background-image: url('assets/sun-icon.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position-x: center;
+}
+.theme-logo{
+    height: 20px;
+    width: 40px;
+    border-radius: 60px;
+    z-index: 0;
+    background-color: black;
+}
+
+/* Hamburger Button */
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: auto;
+  align-self: center; 
+}
+
+/* Responsive Navbar with Hamburger */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+    position: relative;
+  }
+
+  .nav-links-container {
+    display: none; /* hidden by default */
+    flex-direction: column;
+    width: 100%;
+    background: #f9f9f9;
+    padding: 10px;
+    position: absolute;
+    top: 80px;
+    left: 0;
+  }
+
+  .nav-links-container.show {
+    display: flex; /* show when hamburger clicked */
+  }
+
+  .nav-buttons {
+    display: none; /* hide buttons on small screen */
+  }
+}
+
+.main-section-container{
+    background-color: #f3f1ff;
+    min-height: 100vh;
+    width: 70%;
+    margin: 0 auto;
+    
+}
+/* Responsive width adjustment */
+@media (max-width: 768px) {
+  .main-section-container {
+    width: 90%;
+  }
+}
+
+.section-one{
+    width: 100%;
+    height: 560px;
+    display: flex;
+    overflow: hidden;
+    margin-top: 50px;
+}
+.section-one-left{
+    background-color: white;
+    width: 50%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+#resume-checker-heading{
+    margin-top: 20px;
+    font-size: 1.20rem;
+    font-weight: 700;
+    color: #6850fc;
+
+}
+.section-one-left h1{
+    font-size: 4rem;
+
+}
+.section-one-left p{
+    font-size: 1.2rem;
+
+}
+.upload-your-resume{
+    width: 80%;
+    height: 180px;
+    border: 2px solid #6851ff;
+    border-style: dashed;
+    margin: 0 auto;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    gap: 15px;
+    color: #6851ff;
+    margin-top: 20px;
+}
+#upload-icon{
+    font-size: 2rem;
+}
+
+#select-file-btn{
+    background-color: #6851ff;
+    border: none;
+    color: white;
+    height: 25px;
+    width: 150px;
+    border-radius: 4px;
+}
+.section-one-right{
+    width: 50%;
+    background-color: white;
+    height: auto;
+    position: relative;
+}
+.section-one-right img{
+    max-width: 100%;   
+    height: auto;      
+    display: block;    
+    object-fit: contain;
+    position: absolute;
+    bottom: 0;
+    
+}
+
+.section-two{
+     width: 100%;
+    height: auto;
+    display: flex;
+    overflow: hidden;
+    margin-top: 50px;
+    background-color: white;
+
+}
+
+.section-two-left{
+    width: 50%;
+    height: auto;
+}
+.section-two-left img{
+    margin-top: 200px;
+}
+
+.section-two-right{
+    width: 50%;
+    height: auto;
+    display: flex;
+    flex-direction: column ;
+    align-items: start;
+    gap: 20px;
+    padding: 20px;
+}
+.section-two-right h1{
+    font-size: 2.5rem;
+}
+
+.section-two-right h2{
+    font-size: 2rem;
+}
+.section-two-right p{
+    font-size: 1.3rem;
+}
+.purple-btn{
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 50%;
+  background:#6851ff;
+  color:#fff;
+  display: inline-flex;        
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  flex: 0 0 auto;              
+  align-self: flex-start;   
+  border: none;
+}
+.section-three{
+    width: 100%;
+    height: auto;
+    background-color: white;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+    
+}
+.section-three h1{
+    font-size: 3.5rem;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.section-three h3{
+    font-size: 1.5rem;
+}
+.section-three-cards{
+    width: 100%;
+    height: 800px;
+    background-color: white;
+}
+.card-line-1{
+    width: 100%;
+    height: 310px;
+    background-color: #f3f1ff;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.card-1{
+    height: 270px;
+    width: 380px;
+    background-color: white;
+    padding: 30px 10px;
+    display: flex;
+    flex-direction: column;
+}
+.card-1 h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+.card-2{
+      height: 295px;
+    width: 380px;
+    background-color: white;
+    padding: 30px 10px;
+    display: flex;
+    flex-direction: column;
+  
+}
+#card-icon{
+    height: 50px;
+    width: 50px;
+    font-size: 1.6rem;
+}
+.card-2 h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.card-3{
+     height: 310px;
+    width: 380px;
+    background-color: white;
+    padding: 30px 10px;
+    display: flex;
+    flex-direction: column;
+  
+}
+
+.card-3 h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.cards-p{
+  font-size: 1.1rem ;
+  margin-bottom: 10px;
+}
+
+.card-line-2{
+    width: 100%;
+    height: 310px;
+    background-color: #f3f1ff;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.card-4{
+    height: 270px;
+    width: 380px;
+    background-color: white;
+    padding: 30px 10px;
+    display: flex;
+    flex-direction: column;
+}
+.card-4 h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+.card-5{
+      height: 295px;
+    width: 380px;
+    background-color: white;
+    padding: 30px 10px;
+    display: flex;
+    flex-direction: column;
+  
+}
+#card-icon{
+    height: 50px;
+    width: 50px;
+    font-size: 1.6rem;
+}
+.card-5 h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.card-6{
+     height: 310px;
+    width: 380px;
+    background-color: white;
+    padding: 30px 10px;
+    display: flex;
+    flex-direction: column;
+  
+}
+
+.card-6 h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.cards-p{
+  font-size: 1.1rem ;
+  margin-bottom: 10px;
+}
+.section-4{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.section-3-right{
+   line-height: 1.5;
+   padding: 20px;
+   width: 50%;
+   height: auto;
+}
+
+.section-3-right h2{
+   font-size: 2.2rem;
+   margin-bottom: 15px;
+}
+.section-3-right p{
+   margin-bottom: 10px; 
+}
+
+
+.section-3-left {
+    width: 50%;
+    height: auto;
+}
+.section-3-left img{
+    max-height: 560px;
+    max-width: fit-content;
+
+}
+.section-5{
+    width: 100%;
+    height: auto;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+.section-5 h2{
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+/*.upload-your-resume{
+    width: 80%;
+    height: 180px;
+    border: 2px solid #6851ff;
+    border-style: dashed;
+    margin: 0 auto;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    gap: 15px;
+    color: #6851ff;
+    margin-top: 20px;
+}
+#upload-icon{
+    font-size: 2rem;
+}
+
+#upload-your-resume-btn{
+    background-color: #6851ff;
+    border: none;
+    color: white;
+    height: 25px;
+    width: 150px;
+    border-radius: 4px;
+} */
+ 
+.upload-your-resume-2nd{
+    width: 500px;
+    height: 250px;
+    border: 2px solid #6850fc ;
+    border-style: dashed;
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    background-color: white;
+    border-radius: 3px;
+
+}
+.upload-your-resume-2nd i{
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+.upload-resume-btn-2{
+    width: 200px;
+    height: 35px;
+    border-radius: 7px;
+    border: none;
+    background-color: #6850fc;
+    color: white;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.upload-your-resume-2nd p{
+    margin-bottom: 5px;
+}
+.privacy-container{
+    display: flex;
+    margin-top: 20px;
+}
+
+.section-6{
+    width: 100%;
+    height: auto;
+    background-color: white;
+    margin-top: 60px;
+    padding: 20px;
+}
+
+.section-6 h1{
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.questions-div-1{
+    background-color: white;
+    width: 90%;
+    height: 40px;
+    display: flex;
+    margin-bottom: 10px;
+    border-radius: 7px;
+    padding: 10px;
+    align-items: center;
+    justify-content: space-between;
+    
+  
+}
+.questions-div-1 span{
+    color: grey;
+}
+
+/*footer*/
+
+.footer {
+  background: linear-gradient(180deg, #5f2cff, #8a3cff);
+  color: #fff;
+   padding: 50px 50px 20px;
+  font-family: "Arimo", sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  width: 80%;
+  margin: 0 auto;
+
+}
+
+.footer-left {
+  flex: 1;
+  min-width: 280px;
+}
+
+.footer-logo {
+  height: 40px;
+  margin-bottom: 15px;
+}
+
+.footer-desc {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.footer-socials a {
+  color: white;
+  margin-right: 15px;
+  font-size: 1.3rem;
+  transition: 0.3s;
+}
+
+.footer-socials a:hover {
+  color: #000;
+}
+
+.footer-right {
+  flex: 1;
+  min-width: 200px;
+
+   padding: 20px;
+   line-height: 2;  
+}
+
+.footer-right h3 {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.footer-right a {
+  display: block;
+  color: #ddd;
+  margin-bottom: 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-right a:hover {
+  color: #000;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  margin-top: 30px;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.footer-bottom a {
+  color: #ddd;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+.footer-bottom a:hover {
+  color: #000;
+}
+
+.footer-bottom p {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #eee;
+}
+
+.Follow-US
+{
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+/* Responsive */
+@media (max-width: 768px) {
+  .footer {
+    text-align: center;
+  }
+
+  .footer .footer-columns {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer .footer-column {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .footer .footer-column h3,
+  .footer .footer-column p,
+  .footer .footer-column a {
+    text-align: center;
+    display: block;
+  }
+}
+
+/*responsiveness*/
+
+
+/* Tablets and below */
+@media (max-width: 1024px) {
+  .section-one {
+    flex-direction: column;
+    height: auto;
+  }
+  .section-one-left,
+  .section-one-right {
+    width: 100%;
+  }
+  .section-one-left h1 {
+    font-size: 2.5rem;
+  }
+  .section-one-left p {
+    font-size: 1rem;
+  }
+  .section-one-right img {
+    position: static;
+    width: 100%;
+    height: auto;
+  }
+
+  .section-two {
+    flex-direction: column;
+  }
+  .section-two-left,
+  .section-two-right {
+    width: 100%;
+  }
+  .section-two-left img {
+    margin: 0 auto;
+    max-width: 80%;
+  }
+
+  .section-4 {
+    flex-direction: column;
+  }
+  .section-3-left,
+  .section-3-right {
+    width: 100%;
+  }
+  .section-3-left img {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 768px) {
+  .section-three h1 {
+    font-size: 2rem;
+  }
+  .section-three h3 {
+    font-size: 1rem;
+  }
+
+  .section-three-cards {
+    height: auto;
+  }
+  .card-line-1,
+  .card-line-2 {
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+  }
+  .card-1,
+  .card-2,
+  .card-3,
+  .card-4,
+  .card-5,
+  .card-6 {
+    width: 90%;
+    margin-bottom: 20px;
+  }
+
+  .upload-your-resume-2nd {
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .section-4,
+  .section-5 {
+    width: 100% !important;
+    margin: 0 auto !important;
+    padding: 0 15px;  /* thoda andar se gap de deta hai */
+    box-sizing: border-box;
+  }
+}
